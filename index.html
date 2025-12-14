@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Frontend Helper Project</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR (AI GENERATED) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">AI Helper</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navmenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION (AI GENERATED) -->
+    <section id="hero" class="text-center p-5 bg-light">
+        <h1 class="fw-bold">Build Beautiful UI with AI 🚀</h1>
+        <p class="lead mt-3">AI helps you create fast, modern, responsive components instantly.</p>
+        <a href="#features" class="btn btn-primary btn-lg">Explore Features</a>
+    </section>
+
+    <!-- FEATURE CARDS (AI GENERATED) -->
+    <section id="features" class="container py-5">
+        <h2 class="text-center mb-4">AI Generated Components</h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card shadow">
+                    <div class="card-body">
+                        <h5 class="card-title">AI Navbar Generator</h5>
+                        <p>Create clean navigation bars using simple prompts.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card shadow">
+                    <div class="card-body">
+                        <h5 class="card-title">AI Hero Maker</h5>
+                        <p>Generate responsive hero sections in seconds.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card shadow">
+                    <div class="card-body">
+                        <h5 class="card-title">AI Form Builder</h5>
+                        <p>Contact forms, login forms, and more auto-created by AI.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- BONUS: AI GENERATED IMAGE -->
+    <section class="container py-5 text-center">
+        <h2 class="mb-3">AI Generated Image (DALL-E)</h2>
+        <img src="https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d?auto=format&fit=crop&w=800&q=80"
+     class="img-fluid rounded shadow w-40" alt="AI Image">
+
+        <p class="mt-3 text-muted">This image represents AI-generated visual content.</p>
+    </section>
+
+    <!-- PERSONALIZATION LOGIC (BONUS REQUIREMENT) -->
+    <section class="container py-5 text-center">
+        <h2 class="mb-3">Personalized Greeting</h2>
+        <p id="userMessage" class="lead fw-semibold"></p>
+    </section>
+
+    <script>
+        // Simple Personalization Logic
+        const hour = new Date().getHours();
+        let message = "";
+
+        if (hour < 12) {
+            message = "Good morning! 👋 AI is here to help you build amazing things.";
+        } else if (hour < 18) {
+            message = "Good afternoon! Keep creating with the power of AI.";
+        } else {
+            message = "Good evening! Relax and let AI assist your creativity.";
+        }
+
+        document.getElementById("userMessage").innerText = message;
+    </script>
+
+    <!-- CONTACT FORM (AI GENERATED) -->
+    <section id="contact" class="container py-5">
+        <h2 class="text-center mb-4">Contact Us</h2>
+
+        <form class="shadow p-4 rounded">
+            <div class="mb-3">
+                <label class="form-label">Name</label>
+                <input type="text" class="form-control" placeholder="Enter your name ">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control" placeholder="Enter your email">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Message</label>
+                <textarea class="form-control" rows="4" placeholder="Write your message"></textarea>
+            </div>
+
+            <button class="btn btn-primary w-100">Send Message</button>
+        </form>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
